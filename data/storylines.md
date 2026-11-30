@@ -4,17 +4,19 @@
 > Updated throughout the season as stories develop.
 > Championship points live in `standings.md`. This file carries the narrative, not the table.
 
-Last update: 2026-11-23, two days after the Las Vegas Grand Prix (raced Saturday,
-November 21). Qatar is next, then the Abu Dhabi finale.
+Last update: 2026-11-30, the day after the Qatar Grand Prix (November 29). Only the Abu
+Dhabi finale (December 6) is left.
 
 **Where it stands:** **Both titles are settled, and both went to Mercedes.** Kimi Antonelli
 clinched the drivers' title in Mexico City with four rounds to run. At 20 years and 68 days
 he's the youngest champion in F1 history, and Italy's first since Ascari in 1953. Russell P4
 and Antonelli P5 at Interlagos sealed Mercedes' ninth constructors' title, their first since
-2021. What's left to play for is second place. Verstappen won a wild Las Vegas from pole,
-0.639s ahead of Norris, and goes to Qatar with a healthy lead over Hamilton for runner-up.
-McLaren are closing on Red Bull for third in the constructors'. And the Ferraris collided
-again.
+2021. Verstappen has runner-up wrapped up, and Ferrari have locked in second in the
+constructors'. Abu Dhabi still settles two things. Russell, Hamilton and Norris are
+separated by a handful of points for third. And Red Bull and McLaren arrive level on
+points for third in the constructors', Red Bull ahead only on countback. Antonelli
+signed off Qatar with his tenth win, a Mercedes 1-2 that Russell lost after a part from
+Lindblad's car lodged under his Mercedes and damaged the floor.
 
 ---
 
@@ -66,7 +68,10 @@ The 2026 power unit overhaul — electric power tripled, MGU-H gone, 100% sustai
   in F1 myself."
 - **Aston Martin-Honda**: Mexico summed it up — both cars out with engine failures within
   seconds of each other, early in the race. Honda cited cooling; Alonso suggested Honda had
-  underestimated Mexico's altitude.
+  underestimated Mexico's altitude. Both retired in Qatar too, Stroll with a back spasm
+  that leaves him doubtful for Abu Dhabi ("maybe, it might be difficult"). No stand-in
+  confirmed: third driver Jak Crawford ("if we have to put Jak in, I have no concerns at
+  all," says Krack) and reserve Stoffel Vandoorne are the options.
 - **Audi**: First season with its own PU, and reliability still bites — Hulkenberg's car
   caught fire on the reconnaissance lap to the Miami sprint grid. They're also the team
   currently picking a fight with the stewards over one point — see the Tsunoda appeal
@@ -268,7 +273,10 @@ adapted faster than others.
   disappointment." Mexico brought a lap-one penalty and a €5,000 fine for Mercedes when he
   skipped post-race media. Wolff: "There have been too many occasions this season where we
   have let George down." His consolation was sealing the constructors' title with P4 at
-  Interlagos, despite a spin on pit exit.
+  Interlagos, despite a spin on pit exit. Qatar was the year in miniature: Russell on
+  pole, then a lump of Lindblad's car lodged in his floor on lap 2 and Antonelli
+  inherited the win. Antonelli offered three times on the radio to hand it back; the pit
+  wall said no need. Russell's P2 did move him up to third in the standings.
 - **Norris vs Piastri** (McLaren): Reigning champion vs the Australian who almost took the
   2025 title, and the "papaya rules" détente is fraying. Piastri hasn't been on the podium
   since Miami, while Norris has three wins. They collided at Turn 5 on the last lap of the
@@ -340,54 +348,52 @@ adapted faster than others.
 
 ## Recent Incidents & Controversies
 
-### Las Vegas GP (November 21): Verstappen wins a 34-lead-change slipstream fest
+### Qatar GP (November 29): Antonelli's tenth, and Russell's bad luck again
 
-- **Verstappen from pole, by 0.639s from Norris**, with Piastri third and only 1.5s
-  covering the podium. Russell and Antonelli both passed him several times, and each time he
-  had the lead back within a few corners. The race had more than 300 overtakes.
-- **Antonelli lost the podium on the last lap.** He lifted, lost deployment, and both
-  McLarens came by. He finished fourth.
-- **Russell put it in the wall on lap 48**, locking up going up the inside of Antonelli at
-  Turn 5, and limped home ninth. Verstappen on the radio: "Haha. Well done! My god…"
-- **Another Ferrari collision**: Leclerc spun Hamilton at Turn 7, took 10 seconds,
-  and finished tenth. Hamilton was seventh (see "Ferrari's year two").
-- **Safety car on lap 19** after Perez and Câmara collided; Lindblad spun under it. Both
-  Alpines scored big (Gasly P5, Colapinto P6), with Sainz P8. Hadjar lost his front wing,
-  then took a 10s penalty for driving too slowly behind the safety car (P15). Albon didn't
-  start, and Lindblad and Perez retired.
+- **Mercedes 1-2, Antonelli by 31.5s from Russell**, with Piastri third, then Verstappen,
+  Norris, Hamilton and Leclerc. It was a mandatory two-stop (27-lap tyre limit).
+- **Russell had it from pole until debris got him.** A piece of Lindblad's Racing Bulls
+  (he'd slid through the Turn 2 gravel on lap 1) jammed under the Mercedes on lap 2 and
+  wrecked the floor. Wolff: "It was like something exploded under the car." A slow lap-34
+  stop failed to clear it, and Antonelli took the lead.
+- **"Let me know if you want me to let him by at the end"**: Antonelli offered the win back
+  more than once. The team said it wasn't needed, and Wolff had already told the two of
+  them "enough of the racing" earlier on.
+- **Ferrari**: Leclerc briefly led by staying out under the early VSC, then lost time to a
+  right-rear wheel-gun problem and was told to hold P7 behind Hamilton. Two results matter
+  for the standings: Ferrari clinched second in the constructors', and Russell passed
+  Hamilton for third in the drivers'.
+- **DNFs**: Alonso, Stroll (back spasm) and Lindblad. Hadjar let Verstappen through on lap
+  6 and finished eighth.
 
 ### Earlier in the season
 
 The ones still worth knowing about:
 
+- **Las Vegas GP**: Verstappen from pole by 0.639s from Norris in a 34-lead-change
+  slipstream fest. Antonelli lost the podium on the last lap, Russell hit the wall, and
+  Leclerc spun Hamilton. Gasly P5 and Colapinto P6 was a big night for Alpine.
 - **São Paulo GP**: Norris won a wet-dry race from pole by 14.6s after Antonelli spun out
   of the lead. Verstappen went from 21st to P2 (Hadjar was told to let him by, and held
   third), and Russell P4/Antonelli P5 sealed Mercedes' constructors' title. Câmara was 20th
   on debut.
 - **Mexico City GP**: Antonelli's P3 clinched the title. Verstappen won from fifth after
-  the Ferrari Turn 4 clash, then held off Hamilton by eight tenths after a 33-minute red
-  flag. Bottas had a high-speed front-left suspension failure into the Turn 1 barriers and
-  was OK. Both Aston Martins lost their Honda engines early, within seconds of each other.
-  Russell got a 10-second penalty for a lap-1 clash with Hadjar, and Hirakawa scored a point
-  on debut, subbing for Ocon.
+  the Ferrari Turn 4 clash and a 33-minute red flag. Bottas walked away from a suspension
+  failure, and Hirakawa scored a point on debut, subbing for Ocon.
 - **United States GP** (Austin): Antonelli's one-stop win from pole, by 13s. It still left
   the title open for a week. Leclerc P2; Verstappen P3 in a car he called "undriveable,"
   after Red Bull ordered Hadjar to let him through.
-- **Singapore GP** (Sprint weekend): Verstappen four for four, with Sprint pole, Sprint win,
-  GP pole and GP win, the last by 7.3s from Leclerc and Antonelli. In the Sprint, Russell
-  crashed on lap one and Norris and Piastri collided on the last lap. Two mechanical VSCs
-  came in the GP, one of them Bortoleto's Audi catching fire.
+- **Singapore GP** (Sprint weekend): Verstappen swept both poles and both wins. In the
+  Sprint, Russell crashed on lap one and Norris and Piastri collided on the last lap.
 - **Bahrain GP in Malaysia** (Sepang): Verstappen's first win of 2026, from his first pole;
-  Hamilton third from 18th on a slicks gamble. The start was a mess, with torrential rain
-  and then an "unprecedented" software glitch that cut several cars' power on the
-  formation lap. Russell's PU died behind the late safety car.
+  Hamilton third from 18th. Rain and an "unprecedented" software glitch on the formation
+  lap made a mess of the start.
 - **Azerbaijan GP** (Baku): Russell by 0.196s from Verstappen, the closest finish since
   2002. Colapinto took out Gasly and Norris at a restart, and Norris called for a ban and
   then apologised (see Memes). His five-place grid drop reopened the argument over whether
   the FIA has gone too lenient.
-- **Spanish GP** (Madrid): Norris on pole and leading until a badly timed VSC and a slow
-  front-right stop; Antonelli won. The circuit became the story (see "The Madring's
-  debut went badly").
+- **Spanish GP** (Madrid): Norris lost the lead to a badly timed VSC and a slow stop, and
+  Antonelli won. The circuit became the story.
 - **Italian GP** (Monza): Antonelli from 19th to the win; Ferrari's home race was over in
   two laps. Audi's appeal over Tsunoda's P10 is still pending, with no hearing date
   reported.
