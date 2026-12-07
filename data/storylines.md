@@ -4,19 +4,18 @@
 > Updated throughout the season as stories develop.
 > Championship points live in `standings.md`. This file carries the narrative, not the table.
 
-Last update: 2026-11-30, the day after the Qatar Grand Prix (November 29). Only the Abu
-Dhabi finale (December 6) is left.
+Last update: 2026-12-07, the day after the Abu Dhabi finale (December 6). The 2026 season
+is over.
 
 **Where it stands:** **Both titles are settled, and both went to Mercedes.** Kimi Antonelli
 clinched the drivers' title in Mexico City with four rounds to run. At 20 years and 68 days
 he's the youngest champion in F1 history, and Italy's first since Ascari in 1953. Russell P4
 and Antonelli P5 at Interlagos sealed Mercedes' ninth constructors' title, their first since
 2021. Verstappen has runner-up wrapped up, and Ferrari have locked in second in the
-constructors'. Abu Dhabi still settles two things. Russell, Hamilton and Norris are
-separated by a handful of points for third. And Red Bull and McLaren arrive level on
-points for third in the constructors', Red Bull ahead only on countback. Antonelli
-signed off Qatar with his tenth win, a Mercedes 1-2 that Russell lost after a part from
-Lindblad's car lodged under his Mercedes and damaged the floor.
+constructors'. The finale settled the rest: Verstappen won Abu Dhabi with a pass on
+Piastri on the penultimate lap, Russell's P4 kept him third in the drivers' ahead of
+Hamilton and Norris, and a five-second penalty for Norris handed Red Bull third in the
+constructors' over McLaren (McLaren have lodged notice of intention to appeal).
 
 ---
 
@@ -65,13 +64,13 @@ The 2026 power unit overhaul — electric power tripled, MGU-H gone, 100% sustai
   Grand Prix." In Brazil an extra power unit dropped him to 21st on the grid, and he went
   through the field in the wet to finish second. Then Las Vegas: pole and the win in a
   race with 34 lead changes. "Really, really surreal and something I've never seen before
-  in F1 myself."
+  in F1 myself." He closed the year with a record sixth Abu Dhabi win, from fourth on the grid,
+  the week of a family bereavement.
 - **Aston Martin-Honda**: Mexico summed it up — both cars out with engine failures within
   seconds of each other, early in the race. Honda cited cooling; Alonso suggested Honda had
-  underestimated Mexico's altitude. Both retired in Qatar too, Stroll with a back spasm
-  that leaves him doubtful for Abu Dhabi ("maybe, it might be difficult"). No stand-in
-  confirmed: third driver Jak Crawford ("if we have to put Jak in, I have no concerns at
-  all," says Krack) and reserve Stoffel Vandoorne are the options.
+  underestimated Mexico's altitude. Both retired in Qatar too, Stroll with a back spasm,
+  though he made the Abu Dhabi grid. They finished the year lapped, Alonso 16th and Stroll
+  18th at Yas Marina.
 - **Audi**: First season with its own PU, and reliability still bites — Hulkenberg's car
   caught fire on the reconnaissance lap to the Miami sprint grid. They're also the team
   currently picking a fight with the stewards over one point — see the Tsunoda appeal
@@ -348,27 +347,31 @@ adapted faster than others.
 
 ## Recent Incidents & Controversies
 
-### Qatar GP (November 29): Antonelli's tenth, and Russell's bad luck again
+### Abu Dhabi GP (December 6): Verstappen steals the finale
 
-- **Mercedes 1-2, Antonelli by 31.5s from Russell**, with Piastri third, then Verstappen,
-  Norris, Hamilton and Leclerc. It was a mandatory two-stop (27-lap tyre limit).
-- **Russell had it from pole until debris got him.** A piece of Lindblad's Racing Bulls
-  (he'd slid through the Turn 2 gravel on lap 1) jammed under the Mercedes on lap 2 and
-  wrecked the floor. Wolff: "It was like something exploded under the car." A slow lap-34
-  stop failed to clear it, and Antonelli took the lead.
-- **"Let me know if you want me to let him by at the end"**: Antonelli offered the win back
-  more than once. The team said it wasn't needed, and Wolff had already told the two of
-  them "enough of the racing" earlier on.
-- **Ferrari**: Leclerc briefly led by staying out under the early VSC, then lost time to a
-  right-rear wheel-gun problem and was told to hold P7 behind Hamilton. Two results matter
-  for the standings: Ferrari clinched second in the constructors', and Russell passed
-  Hamilton for third in the drivers'.
-- **DNFs**: Alonso, Stroll (back spasm) and Lindblad. Hadjar let Verstappen through on lap
-  6 and finished eighth.
+- **Verstappen won by 1.672s from Piastri**, with Antonelli third. Verstappen started
+  fourth, passed Hadjar early, undercut Antonelli, then reeled in both McLarens and took
+  the lead from Piastri on lap 57 of 58. Piastri reckoned he should have defended
+  differently. Verstappen, on a hard week: "It's been a very tough week for the family."
+- **Hadjar's maiden pole**, ahead of Verstappen, but he faded to eighth after losing rear
+  downforce: "It was just becoming undriveable."
+- **Norris's penalty decided the constructors'.** He crossed the line fourth, got five
+  seconds for leaving the track and gaining an advantage in his fight with Russell, and
+  dropped to fifth. That swung third in the constructors' to Red Bull. The result is
+  subject to McLaren's notice of intention to appeal.
+- **Antonelli** led early but lost out with a slow pit stop. Piastri led on a long medium
+  one-stop. Mekies: "Nobody has run such a long stint on the medium, but I think this is
+  where the race hinged."
+- **DNFs**: Lindblad on lap 1 after a clash with Gasly (who got five seconds for it),
+  plus Bottas and Bortoleto.
 
 ### Earlier in the season
 
 The ones still worth knowing about:
+
+- **Qatar GP**: Antonelli's tenth win in a Mercedes 1-2. Russell had it from pole until a
+  piece of Lindblad's car lodged under his floor on lap 2; Antonelli offered the win back
+  more than once and was told not to bother. Ferrari clinched second in the constructors'.
 
 - **Las Vegas GP**: Verstappen from pole by 0.639s from Norris in a 34-lead-change
   slipstream fest. Antonelli lost the podium on the last lap, Russell hit the wall, and
