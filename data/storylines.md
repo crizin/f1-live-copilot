@@ -4,8 +4,8 @@
 > Updated throughout the season as stories develop.
 > Championship points live in `standings.md`. This file carries the narrative, not the table.
 
-Last update: 2026-12-07, the day after the Abu Dhabi finale (December 6). The 2026 season
-is over.
+Last update: 2026-12-15, after the FIA gala in Shanghai (December 12). The 2026 season
+is over, and so is the off-track paperwork.
 
 **Where it stands:** **Both titles are settled, and both went to Mercedes.** Kimi Antonelli
 clinched the drivers' title in Mexico City with four rounds to run. At 20 years and 68 days
@@ -15,7 +15,9 @@ and Antonelli P5 at Interlagos sealed Mercedes' ninth constructors' title, their
 constructors'. The finale settled the rest: Verstappen won Abu Dhabi with a pass on
 Piastri on the penultimate lap, Russell's P4 kept him third in the drivers' ahead of
 Hamilton and Norris, and a five-second penalty for Norris handed Red Bull third in the
-constructors' over McLaren (McLaren have lodged notice of intention to appeal).
+constructors' over McLaren, by a single point. McLaren's right of review was thrown out on
+December 12, so that's final. Antonelli lifted the actual trophy at the FIA gala in Shanghai
+the same night.
 
 ---
 
@@ -58,11 +60,9 @@ The 2026 power unit overhaul — electric power tripled, MGU-H gone, 100% sustai
   the year. Singapore: the full sweep, both poles and both wins, his first ever at Marina
   Bay. "It's taken a while, but I think this race was very good... The last two races have
   been really positive for us." Austin cooled it a little — a poor start, a car that was
-  hard to drive — but he still dragged it to third, and then Mexico City brought another
-  win, his sixth there: from fifth on the grid, through the Ferrari mess and a red-flag
-  restart, holding Hamilton off by eight tenths. "They should actually call it the 'Maxico'
-  Grand Prix." In Brazil an extra power unit dropped him to 21st on the grid, and he went
-  through the field in the wet to finish second. Then Las Vegas: pole and the win in a
+  hard to drive — but he still dragged it to third, and then Mexico City brought his sixth
+  win there (see Memes for "Maxico"). In Brazil an extra power unit dropped him to 21st on
+  the grid, and he went through the field in the wet to finish second. Then Las Vegas: pole and the win in a
   race with 34 lead changes. "Really, really surreal and something I've never seen before
   in F1 myself." He closed the year with a record sixth Abu Dhabi win, from fourth on the grid,
   the week of a family bereavement.
@@ -131,7 +131,11 @@ two seconds because I was already crying, basically." Vettel sent his congratula
 Instagram video: "Only very few of us manage to achieve that, and nobody has done it as young
 as you."
 
-Nine wins got him here. He became the youngest championship leader ever back at Suzuka, at
+The real trophy waited for the FIA gala in Shanghai on December 12, where Ben Sulayem
+handed it over. Mercedes collected their ninth constructors' trophy too. Verstappen, the
+runner-up for the second year running, skipped it for personal reasons.
+
+Ten wins got him here. He became the youngest championship leader ever back at Suzuka, at
 19, and from then on the things that slowed him down were his own car and the stewards, not
 a rival on track: the Barcelona PU failure four laps from the flag while running second, and
 a bizarre left-front wheel-shield failure at Silverstone that turned a near-certain win into
@@ -174,30 +178,23 @@ in the Red Bull while Hadjar sat out a wrist fracture, goes back to Racing Bulls
 September 30 ("This is absolutely not the end of my Formula 1 career"), and on October 15
 Haas signed the 21-year-old Brazilian Rafael Câmara — F2 championship leader, Ferrari
 junior, same pipeline as Bearman — for 2027. Komatsu: "such a young, amazing talent."
-No 2027 contract has been announced for Bearman, though both sides have said they want to
-continue. After the Mexico blow-up (below), Haas confirmed Ocon won't race for them again in 2026 and brought Câmara's debut
-forward to his home race at Interlagos, where he finished 20th, two laps down. Haas kept
-him in the car for Las Vegas (P16, after a lap-19 clash with Perez that brought out the
-safety car), with reserve Ryo Hirakawa back in the car for FP1 that weekend.
+Bearman was finally confirmed alongside him on November 26, which filled the last 2027
+seat. Komatsu called it "a natural decision." After the Mexico blow-up (below), Haas
+benched Ocon for the rest of 2026 and brought Câmara's debut forward to his home race at Interlagos, where he finished 20th, two laps down, and kept him
+in the car for the rest of the year.
 
-**Ocon's exit got ugly early.** Haas pulled him out of the Mexico City weekend after Friday
-practice, with no reason given. On Friday he was unhappy about running mediums instead of
-softs in FP2 ("don't do this to me" on the radio), and a heated discussion with Komatsu
-followed that evening. Press reports said it turned physical. Ocon admitted "a difference in
-viewpoints led to a discussion" but "categorically" rejected any suggestion of physical
-violence. Komatsu would only say: "I can't tell you much but I can tell you he's not ill."
-Reserve Ryo Hirakawa stepped in at 32, qualified 19th, and inherited tenth after penalties,
-scoring a point on his debut. Ocon never came back, and he's a self-declared "free agent"
-with no 2027 seat.
+**Ocon's exit got ugly early.** Haas pulled him out of the Mexico City weekend after a
+tyre-choice dispute with race engineer Laura Mueller in second practice (he wanted softs
+for his long run, the team wanted mediums), followed by a row with Komatsu. Press reports said it turned
+physical; Ocon "categorically" rejected that. Reserve Ryo Hirakawa stepped in at 32 and
+scored a point on debut. Ocon never came back and has no 2027 seat.
 
 **Alonso isn't retiring.** Aston Martin confirmed an unchanged Alonso-Stroll line-up for
 2027 on September 29. Alonso: "racing is my life, my passion, and I know I still have
 the speed and determination to compete at the highest level."
 
 **Racing Bulls kept both drivers.** Lawson and Lindblad are confirmed for 2027 (announced
-November 12). Red Bull junior Nikola Tsolov had been in the frame as a replacement, and
-the announcement said nothing about plans for him. Permane: "I have no doubt that this is
-the best driver line-up for us."
+November 12), leaving Red Bull junior Nikola Tsolov waiting.
 
 ### Ferrari's year two — and the rules-of-engagement row
 
@@ -237,10 +234,8 @@ of his own for passing Norris off track. Vasseur didn't hedge: "It's completely
 unacceptable today." He also told Leclerc on the radio: "Charles, I want to see you after
 the race before everything."
 
-The backdrop: year two at Maranello delivered the moment the whole move was for, Hamilton's
-maiden Ferrari win at Barcelona, and Leclerc answered with a controlled Silverstone win.
-The pecking order has changed hands all year without either of them landing a decisive
-blow, which is precisely why the no-rules question got so loud at Monza.
+The backdrop: Hamilton's maiden Ferrari win at Barcelona, Leclerc's answer at Silverstone,
+and a pecking order that changed hands all year without either landing a decisive blow.
 
 ### Things worth remembering about this calendar
 
@@ -357,13 +352,19 @@ adapted faster than others.
   downforce: "It was just becoming undriveable."
 - **Norris's penalty decided the constructors'.** He crossed the line fourth, got five
   seconds for leaving the track and gaining an advantage in his fight with Russell, and
-  dropped to fifth. That swung third in the constructors' to Red Bull. The result is
-  subject to McLaren's notice of intention to appeal.
+  dropped to fifth. That swung third in the constructors' to Red Bull by one point.
+  McLaren petitioned for a right of review with 360-degree camera footage. The FIA rejected
+  it on December 12: the footage was new but could have been requested at the time, and in
+  any case "it is not significant." The result stands.
 - **Antonelli** led early but lost out with a slow pit stop. Piastri led on a long medium
   one-stop. Mekies: "Nobody has run such a long stint on the medium, but I think this is
   where the race hinged."
 - **DNFs**: Lindblad on lap 1 after a clash with Gasly (who got five seconds for it),
   plus Bottas and Bortoleto.
+- **The post-season test** (December 8): each team ran one car on Pirelli's 2027 tyres,
+  with a set of the new C6 available, and a second car for young drivers on 2026 rubber.
+  Hadjar topped it by over half a second from Norris. Verstappen sat it out, Câmara lost
+  two hours to a hydraulics stop, and both Ferraris had problems.
 
 ### Earlier in the season
 
@@ -383,20 +384,14 @@ The ones still worth knowing about:
 - **Mexico City GP**: Antonelli's P3 clinched the title. Verstappen won from fifth after
   the Ferrari Turn 4 clash and a 33-minute red flag. Bottas walked away from a suspension
   failure, and Hirakawa scored a point on debut, subbing for Ocon.
-- **United States GP** (Austin): Antonelli's one-stop win from pole, by 13s. It still left
-  the title open for a week. Leclerc P2; Verstappen P3 in a car he called "undriveable,"
-  after Red Bull ordered Hadjar to let him through.
-- **Singapore GP** (Sprint weekend): Verstappen swept both poles and both wins. In the
-  Sprint, Russell crashed on lap one and Norris and Piastri collided on the last lap.
-- **Bahrain GP in Malaysia** (Sepang): Verstappen's first win of 2026, from his first pole;
-  Hamilton third from 18th. Rain and an "unprecedented" software glitch on the formation
-  lap made a mess of the start.
+- **United States GP** (Austin): Antonelli's win from pole, by 13s. Leclerc P2, Verstappen
+  P3 after Red Bull ordered Hadjar to let him through.
+- **Sepang and Singapore**: Verstappen's breakthrough. First pole and win at Sepang
+  (Hamilton third from 18th), then a full sweep of the Singapore Sprint weekend.
 - **Azerbaijan GP** (Baku): Russell by 0.196s from Verstappen, the closest finish since
   2002. Colapinto took out Gasly and Norris at a restart, and Norris called for a ban and
   then apologised (see Memes). His five-place grid drop reopened the argument over whether
   the FIA has gone too lenient.
-- **Spanish GP** (Madrid): Norris lost the lead to a badly timed VSC and a slow stop, and
-  Antonelli won. The circuit became the story.
 - **Italian GP** (Monza): Antonelli from 19th to the win; Ferrari's home race was over in
   two laps. Audi's appeal over Tsunoda's P10 is still pending, with no hearing date
   reported.
