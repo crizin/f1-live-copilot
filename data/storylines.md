@@ -4,8 +4,8 @@
 > Updated throughout the season as stories develop.
 > Championship points live in `standings.md`. This file carries the narrative, not the table.
 
-Last update: 2026-12-15, after the FIA gala in Shanghai (December 12). The 2026 season
-is over, and so is the off-track paperwork.
+Last update: 2026-12-21, after Vasseur's Ferrari resignation (December 14). The 2026
+season is over, but the off-season has already claimed one big name in the paddock.
 
 **Where it stands:** **Both titles are settled, and both went to Mercedes.** Kimi Antonelli
 clinched the drivers' title in Mexico City with four rounds to run. At 20 years and 68 days
@@ -17,7 +17,8 @@ Piastri on the penultimate lap, Russell's P4 kept him third in the drivers' ahea
 Hamilton and Norris, and a five-second penalty for Norris handed Red Bull third in the
 constructors' over McLaren, by a single point. McLaren's right of review was thrown out on
 December 12, so that's final. Antonelli lifted the actual trophy at the FIA gala in Shanghai
-the same night.
+the same night. Two days later Fred Vasseur quit Ferrari, so the 2027 grid is set, but the
+team-boss line-up isn't.
 
 ---
 
@@ -148,9 +149,8 @@ black-and-white flag.
 
 Monza is the one people will remember. Now 20, he took a 30-place PU penalty at his home
 race, started 19th on hards, gambled on mediums at the lap-2 restart while most went hard,
-and led inside 18 laps. Brundle called it one of the best races he'd commentated on in 30
-years. First Italian to win at Monza since Ludovico Scarfiotti in 1966 — in a Mercedes,
-which the tifosi seemed entirely fine with once the noise started. Madrid was the
+and led inside 18 laps. First Italian to win at Monza since Ludovico Scarfiotti in 1966, in
+a Mercedes, which the tifosi seemed entirely fine with once the noise started. Madrid was the
 inherited kind, and he said so: "I think Lando today deserved to win."
 
 The clearest sign of where he stands isn't any single result: Mercedes ordered Russell to
@@ -184,19 +184,34 @@ benched Ocon for the rest of 2026 and brought Câmara's debut forward to his hom
 in the car for the rest of the year.
 
 **Ocon's exit got ugly early.** Haas pulled him out of the Mexico City weekend after a
-tyre-choice dispute with race engineer Laura Mueller in second practice (he wanted softs
-for his long run, the team wanted mediums), followed by a row with Komatsu. Press reports said it turned
-physical; Ocon "categorically" rejected that. Reserve Ryo Hirakawa stepped in at 32 and
-scored a point on debut. Ocon never came back and has no 2027 seat.
+tyre-choice dispute with his race engineer and a row with Komatsu. Press reports said it
+turned physical, which Ocon "categorically" rejected. Reserve Ryo Hirakawa scored a point
+on debut. Ocon never came back and has no 2027 seat.
 
 **Alonso isn't retiring.** Aston Martin confirmed an unchanged Alonso-Stroll line-up for
 2027 on September 29. Alonso: "racing is my life, my passion, and I know I still have
 the speed and determination to compete at the highest level."
 
+**Aston Martin changed bosses instead of drivers.** On December 10 they named Jonathan
+Wheatley team principal from January 2027. He left Audi's top job in March, shortly after
+the 2026 season began. Newey had been holding both the team principal and managing
+technical partner roles; he drops the team principal title and stays on as managing
+technical partner, with Wheatley (trackside) and Enrico Cardile (newly promoted to managing
+director of performance and technical) both reporting to him. Mike Krack, team boss from
+2022 to 2025 and lately chief trackside officer, left after the season.
+
 **Racing Bulls kept both drivers.** Lawson and Lindblad are confirmed for 2027 (announced
 November 12), leaving Red Bull junior Nikola Tsolov waiting.
 
-### Ferrari's year two — and the rules-of-engagement row
+### Ferrari's year two, the rules-of-engagement row, and Vasseur's exit
+
+**Vasseur is gone.** On December 14 Ferrari announced he'd resigned as team principal with
+immediate effect, after four years, "for personal reasons." CEO Benedetto Vigna has
+interim charge, and he has barely any direct motorsport experience. Ferrari says it's looking
+at internal and external candidates and wants someone in place before 2027 starts. Horner's
+name has been floated before, but nothing is confirmed. The timing makes it hard not to read
+it alongside the season below: second in the constructors', a long way behind Mercedes, and
+a Hamilton–Leclerc relationship that cost them points more than once.
 
 Ferrari's home weekend detonated: Hamilton and Leclerc touched at the first chicane on lap
 1, Leclerc crashed out of the race on lap 2, and Ferrari was down to one car in front of
@@ -267,10 +282,9 @@ adapted faster than others.
   disappointment." Mexico brought a lap-one penalty and a €5,000 fine for Mercedes when he
   skipped post-race media. Wolff: "There have been too many occasions this season where we
   have let George down." His consolation was sealing the constructors' title with P4 at
-  Interlagos, despite a spin on pit exit. Qatar was the year in miniature: Russell on
-  pole, then a lump of Lindblad's car lodged in his floor on lap 2 and Antonelli
-  inherited the win. Antonelli offered three times on the radio to hand it back; the pit
-  wall said no need. Russell's P2 did move him up to third in the standings.
+  Interlagos. Qatar was the year in miniature: Russell on pole, then a lump of Lindblad's
+  car lodged in his floor on lap 2 and Antonelli inherited the win, offering three times on
+  the radio to hand it back.
 - **Norris vs Piastri** (McLaren): Reigning champion vs the Australian who almost took the
   2025 title, and the "papaya rules" détente is fraying. Piastri hasn't been on the podium
   since Miami, while Norris has three wins. They collided at Turn 5 on the last lap of the
@@ -288,11 +302,8 @@ adapted faster than others.
   sustained.
 - **Hamilton vs Verstappen**: dormant for years, awake again. Mexico had them nose to tail
   after the red-flag restart, Verstappen winning by 0.799s, and Sepang put them on the
-  front row together, Verstappen on pole by 0.298s. Austria gave us "Clear
-  penalty!" on the radio and Hamilton's "you don't expect to go around the outside of a
-  champion" reply; Madrid gave us an early scrap over corner-cutting that both of them took
-  to the radio, Hamilton wanting the stewards involved and Verstappen insisting Hamilton
-  started it. Neither is in a title fight. Both are entirely willing anyway.
+  front row together. Austria gave us "Clear penalty!" on the radio and Madrid a
+  corner-cutting row. Neither was in a title fight. Both were entirely willing anyway.
 
 ---
 
@@ -324,9 +335,6 @@ adapted faster than others.
   did worse, and then, "with the benefit of two days," Norris messaged Colapinto to
   apologise and the whole thing reversed polarity. Both of them came out of it looking
   better than the internet did.
-- **"Can I? Really?"**: Antonelli in Singapore, on being told he could wrap the title up in
-  Austin. He couldn't, so it waited a week, and when it came he lost "probably two seconds"
-  on the last lap crying in the car.
 - **"Pushed out by my own teammate"**: Hamilton's radio in Mexico, after the Turn 4 clash
   with Leclerc that cost Ferrari a 1-2. It's the sequel to "There are no rules," and it's
   being used the same way.
@@ -356,11 +364,8 @@ adapted faster than others.
   McLaren petitioned for a right of review with 360-degree camera footage. The FIA rejected
   it on December 12: the footage was new but could have been requested at the time, and in
   any case "it is not significant." The result stands.
-- **Antonelli** led early but lost out with a slow pit stop. Piastri led on a long medium
-  one-stop. Mekies: "Nobody has run such a long stint on the medium, but I think this is
-  where the race hinged."
-- **DNFs**: Lindblad on lap 1 after a clash with Gasly (who got five seconds for it),
-  plus Bottas and Bortoleto.
+- **Antonelli** led early but lost out with a slow pit stop. Lindblad, Bottas and Bortoleto
+  didn't finish.
 - **The post-season test** (December 8): each team ran one car on Pirelli's 2027 tyres,
   with a set of the new C6 available, and a second car for young drivers on 2026 rubber.
   Hadjar topped it by over half a second from Norris. Verstappen sat it out, Câmara lost
@@ -370,9 +375,8 @@ adapted faster than others.
 
 The ones still worth knowing about:
 
-- **Qatar GP**: Antonelli's tenth win in a Mercedes 1-2. Russell had it from pole until a
-  piece of Lindblad's car lodged under his floor on lap 2; Antonelli offered the win back
-  more than once and was told not to bother. Ferrari clinched second in the constructors'.
+- **Qatar GP**: Antonelli's tenth win, in a Mercedes 1-2 (see Rivalries). Ferrari clinched
+  second in the constructors'.
 
 - **Las Vegas GP**: Verstappen from pole by 0.639s from Norris in a 34-lead-change
   slipstream fest. Antonelli lost the podium on the last lap, Russell hit the wall, and
@@ -386,8 +390,6 @@ The ones still worth knowing about:
   failure, and Hirakawa scored a point on debut, subbing for Ocon.
 - **United States GP** (Austin): Antonelli's win from pole, by 13s. Leclerc P2, Verstappen
   P3 after Red Bull ordered Hadjar to let him through.
-- **Sepang and Singapore**: Verstappen's breakthrough. First pole and win at Sepang
-  (Hamilton third from 18th), then a full sweep of the Singapore Sprint weekend.
 - **Azerbaijan GP** (Baku): Russell by 0.196s from Verstappen, the closest finish since
   2002. Colapinto took out Gasly and Norris at a restart, and Norris called for a ban and
   then apologised (see Memes). His five-place grid drop reopened the argument over whether
